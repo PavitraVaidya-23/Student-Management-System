@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>Manage your student records easily</p>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+    <h2 id="formTitle">Add New Student</h2>
+
+    <form id="studentForm">
+
+        <div class="input-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter student name">
+        </div>
+
+        <div class="input-group">
+            <label for="rollNo">Roll Number</label>
+            <input type="text" id="rollNo" placeholder="Enter roll number">
+        </div>
+
+        <div class="input-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter email address">
+        </div>
+
+        <div class="input-group">
+            <label for="course">Course</label>
+            <input type="text" id="course" placeholder="Enter course">
+        </div>
+
+        <button type="submit">Add Student</button>
+        <button type="button" id="cancelEditBtn" style="display: none;">
+    Cancel Edit
+</button>
+
+    </form>
+</section>
+
+        <section class="records-section">
+
+    <h2>Student Records</h2>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search students...">
+
+    <div class="table-container">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll Number</th>
+                    <th>Email</th>
+                    <th>Course</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList">
+                <!-- Student records will appear here -->
+            </tbody>
+        </table>
+    </div>
+</section>
+
+    </main>
+
+</div>
+        
+
+    <script src="script.js"></script>
+</body>
+</html>
